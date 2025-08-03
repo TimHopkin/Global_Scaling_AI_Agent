@@ -1,0 +1,261 @@
+# Product Requirements Document (PRD)
+# Global Scaling AI Agent (GLAI) for Company Expansion
+
+## Document Information
+- **Product Name**: Global Scaling AI Agent (GLAI)
+- **Version**: 1.0 MVP
+- **Date**: August 2025
+- **Status**: Draft
+- **Owner**: Digital Land Solutions
+- **Stakeholders**: CEO, Development Team, Expansion Leads
+
+## 1. Executive Summary
+
+### 1.1 Product Vision
+GLAI is an AI-powered platform that enables UK companies to scale globally with speed, cost-effectiveness, and minimal manual effort. The system automates 70-80% of international expansion tasks through AI agents while providing visual insights and guided workflows.
+
+### 1.2 Business Objectives
+- Reduce time to market entry from months to weeks
+- Minimize expansion costs by £20K-50K per country
+- Automate administrative tasks to reduce CEO involvement to oversight
+- Enable non-technical users to manage complex expansion processes
+- Create scalable solution for any UK company
+
+### 1.3 Success Metrics
+- Time to "Active" state: <1 week simulation
+- Task automation rate: 80%
+- User satisfaction: >4.5/5
+- Cost reduction vs traditional consultancy: >60%
+
+## 2. Market Analysis
+
+### 2.1 Target Market
+- **Primary**: UK SMEs (50-500 employees) seeking international expansion
+- **Secondary**: Scale-ups and mid-market companies
+- **Initial Focus**: Technology and service companies like Digital Land Solutions
+
+### 2.2 Competitive Landscape
+- Traditional expansion consultancies (slow, expensive)
+- EOR providers (limited scope)
+- Manual research tools (time-intensive)
+- **Competitive Advantage**: AI-driven automation + visual insights + end-to-end workflow
+
+## 3. User Requirements
+
+### 3.1 Primary Personas
+**Persona 1: CEO/Expansion Lead**
+- Profile: Busy executive, limited international experience
+- Goals: Quick market assessment, actionable plans, delegatable tasks
+- Pain Points: Time constraints, compliance complexity, cost concerns
+- Success Criteria: Visual insights, automated workflows, clear progress tracking
+
+### 3.2 User Journey Map
+1. **Discovery**: Enter company name → Auto-profile generation (5-10s)
+2. **Analysis**: View global map → Identify target countries
+3. **Planning**: Select country → Generate customized expansion plan
+4. **Execution**: Launch AI agents → Monitor tick-box workflow
+5. **Activation**: Reach "Active" state → Ready for recruitment
+
+## 4. Functional Requirements
+
+### 4.1 FR-01: Company Profile Generator
+**Priority**: P0 (Critical)
+**Description**: Automated company profiling from public sources
+
+**Requirements**:
+- Query Companies House API for registration data
+- Scrape website for business description and services
+- Aggregate search results for industry classification
+- Generate structured JSON profile
+- Handle 1-2 name ambiguities with suggestions
+
+**Inputs**: Company name (text)
+**Outputs**: Company profile (JSON format)
+**Performance**: <10 seconds generation time
+**Data Sources**: Companies House, Google Search, LinkedIn
+
+### 4.2 FR-02: Global Interactive Map
+**Priority**: P0 (Critical)
+**Description**: Visual dashboard showing countries ranked by ease of access
+
+**Requirements**:
+- Display 200+ countries with color-coded rankings
+- Integrate Ease of Doing Business Index data
+- Customize scores for UK companies (+English speaking, +EU/FTA)
+- Hover tooltips with score breakdowns
+- Filter by company profile relevance
+
+**Technology**: Leaflet.js or Google Maps API
+**Data Refresh**: Quarterly updates
+**Performance**: Real-time interactions
+
+### 4.3 FR-03: Country Profile Viewer
+**Priority**: P0 (Critical)
+**Description**: Detailed country information tailored to company profile
+
+**Requirements**:
+- Display country overview (GDP, regulations, rankings)
+- Show company-specific market fit analysis
+- List entry requirements (entity types, visas, taxes, timeline)
+- Provide regulatory compliance overview
+- Source data from World Bank APIs
+
+**Outputs**: Structured country profile with recommendations
+
+### 4.4 FR-04: Expansion Plan Builder
+**Priority**: P0 (Critical)
+**Description**: AI-generated expansion plans with automated workflows
+
+**Requirements**:
+- Generate phase-based expansion plans (5 phases minimum)
+- Create tick-box workflow interface
+- Integrate multi-agent system for automation
+- Track task status (Pending/In Progress/Complete/Active)
+- Provide escalation paths for human intervention
+
+**Agent Types**:
+- Coordinator Agent: Oversees workflow sequence
+- Research Agent: Market analysis and compliance scanning
+- Automation Agent: Document generation and template creation
+- Hiring Agent: Recruitment planning and contract drafting
+
+**Workflow States**:
+1. Research Phase
+2. Entity Setup Phase
+3. HR/Recruitment Phase
+4. Compliance Phase
+5. Activation Phase
+
+### 4.5 FR-05: Agent Orchestration System
+**Priority**: P1 (High)
+**Description**: Multi-agent workflow management
+
+**Requirements**:
+- Chain agent interactions in logical sequence
+- Handle task dependencies and prerequisites
+- Provide real-time status updates
+- Generate notifications for completions/escalations
+- Mock automation for MVP (no real filings)
+
+**Technology**: LangChain or similar agent framework
+**AI Models**: OpenAI GPT-4 or Groq for processing
+
+## 5. Non-Functional Requirements
+
+### 5.1 Performance Requirements
+- Company profiling: <10 seconds
+- Map interactions: Real-time (<100ms)
+- Plan generation: <5 minutes
+- System availability: 99.5% uptime
+
+### 5.2 Security Requirements
+- User authentication via OAuth
+- Data encryption in transit and at rest
+- GDPR compliance for EU data
+- Anonymization of sensitive information
+- No storage of payment information in MVP
+
+### 5.3 Usability Requirements
+- Mobile-responsive design
+- Intuitive dashboard interface
+- Tooltips and guided workflows
+- Export functionality (PDF reports)
+- Multi-language support (future)
+
+### 5.4 Scalability Requirements
+- Support 100+ concurrent users
+- Handle 1000+ company profiles
+- Process 200+ countries data
+- Horizontal scaling capability
+
+## 6. Technical Architecture
+
+### 6.1 Technology Stack
+**Frontend**: React.js with responsive design
+**Backend**: Node.js or Python FastAPI
+**Database**: Firebase for rapid development
+**AI/ML**: OpenAI API, LangChain for agents
+**Maps**: Mapbox or Google Maps API
+**Hosting**: AWS or Google Cloud Platform
+
+### 6.2 Data Architecture
+**Company Profiles**: JSON documents in Firebase
+**Country Data**: Structured database with API integration
+**User Data**: Authentication and preferences
+**Workflow States**: Real-time database for agent coordination
+
+### 6.3 Integration Requirements
+- Companies House API
+- World Bank APIs
+- Google Search API
+- Email notification service
+- Future: EOR provider APIs
+
+## 7. Development Plan
+
+### 7.1 MVP Timeline (3-4 months)
+**Month 1**: Company profiling + Interactive map
+**Month 2**: Country profiles + Basic agent system
+**Month 3**: Full workflow automation + Testing
+**Month 4**: DLS pilot + Refinements
+
+### 7.2 Resource Requirements
+**Budget**: £50K-100K for MVP
+**Team**: 2-3 full-stack developers, 1 AI/ML specialist
+**Timeline**: 16 weeks to MVP launch
+
+### 7.3 Risk Management
+**Data Accuracy**: Implement source citations and user edit capability
+**Agent Failures**: Fallback to manual task completion
+**API Limitations**: Cache data and implement rate limiting
+**Compliance**: Legal review of automation boundaries
+
+## 8. Success Criteria & KPIs
+
+### 8.1 MVP Success Metrics
+- Generate accurate company profile for DLS: ✓
+- Display functional global map with rankings: ✓
+- Complete workflow simulation for 1 country: ✓
+- Achieve 80% task automation rate: Target
+- User completes flow in <30 minutes: Target
+
+### 8.2 Post-MVP Metrics
+- Monthly Active Users: 50+ (6 months)
+- Countries with Active status achieved: 10+
+- Customer satisfaction: >4.5/5
+- Revenue per customer: £2K+ annually
+
+## 9. Future Roadmap
+
+### 9.1 Phase 2 Enhancements
+- Real entity registration integration
+- EOR provider partnerships
+- Advanced compliance automation
+- Multi-company portfolio management
+
+### 9.2 Phase 3 Vision
+- AI-powered market intelligence
+- Automated recruitment flows
+- Financial planning integration
+- Global expansion analytics dashboard
+
+## 10. Appendices
+
+### 10.1 Reference Data
+- Digital Land Solutions profile example
+- Ease of Doing Business rankings
+- Sample expansion workflow
+- Technical API specifications
+
+### 10.2 Assumptions & Constraints
+- UK company focus for MVP
+- English language interface
+- Mock automation (no real filings)
+- Public data availability
+- AI model API availability and costs
+
+---
+**Document Control**
+- Last Updated: August 2025
+- Next Review: September 2025
+- Approval Required: CEO, CTO, Lead Developer

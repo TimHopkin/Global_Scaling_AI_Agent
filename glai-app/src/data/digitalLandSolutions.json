@@ -1,0 +1,33 @@
+{
+  "id": "dls-001",
+  "name": "DIGITALLANDSOLUTIONS LTD",
+  "registrationNumber": "09850158",
+  "incorporatedDate": "2015-08-10",
+  "address": {
+    "street": "The Dome, Mackie's Corner",
+    "city": "Sunderland",
+    "postalCode": "SR1 1TX",
+    "country": "United Kingdom"
+  },
+  "industry": "Geospatial Technology",
+  "businessType": "Private Limited Company",
+  "description": "Digital Land Solutions develops innovative mapping and GIS solutions for land management, serving agriculture, environment, and property sectors through The Land App platform.",
+  "website": "https://thelandapp.com",
+  "employees": "11-50",
+  "revenue": "£1M-5M",
+  "strengths": [
+    "Proprietary mapping technology",
+    "Strong agricultural sector connections",
+    "Proven GIS expertise",
+    "UK market leadership in land management"
+  ],
+  "globalExpansionReadiness": {
+    "score": 8.5,
+    "factors": [
+      "Scalable SaaS platform",
+      "Universal land management needs",
+      "English-speaking advantage",
+      "Strong technical team"
+    ]
+  }
+}

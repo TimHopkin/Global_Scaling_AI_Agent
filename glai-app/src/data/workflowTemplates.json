@@ -1,0 +1,245 @@
+{
+  "expansionWorkflow": {
+    "phases": [
+      {
+        "id": "research",
+        "name": "Market Research & Analysis",
+        "status": "pending",
+        "estimatedDuration": "3-5 days",
+        "tasks": [
+          {
+            "id": "market-analysis",
+            "title": "Conduct Market Size Analysis",
+            "description": "Analyze total addressable market for land management solutions in target country",
+            "status": "pending",
+            "assignedTo": "ai",
+            "priority": "high",
+            "estimatedDuration": "2 days"
+          },
+          {
+            "id": "competitor-research",
+            "title": "Competitive Landscape Research",
+            "description": "Identify and analyze key competitors in the agricultural technology space",
+            "status": "pending",
+            "assignedTo": "ai",
+            "priority": "high",
+            "estimatedDuration": "1 day"
+          },
+          {
+            "id": "regulatory-scan",
+            "title": "Regulatory Compliance Scan",
+            "description": "Review agricultural data regulations and land management compliance requirements",
+            "status": "pending",
+            "assignedTo": "ai",
+            "priority": "medium",
+            "estimatedDuration": "2 days"
+          },
+          {
+            "id": "customer-validation",
+            "title": "Customer Validation Research",
+            "description": "Identify potential customers and validate product-market fit",
+            "status": "pending",
+            "assignedTo": "human",
+            "priority": "high",
+            "estimatedDuration": "3 days"
+          }
+        ]
+      },
+      {
+        "id": "entity-setup",
+        "name": "Legal Entity Setup",
+        "status": "pending",
+        "estimatedDuration": "2-6 weeks",
+        "tasks": [
+          {
+            "id": "entity-structure",
+            "title": "Determine Optimal Entity Structure",
+            "description": "Analyze tax implications and choose between subsidiary, branch, or representative office",
+            "status": "pending",
+            "assignedTo": "ai",
+            "priority": "high",
+            "dependencies": ["research"],
+            "estimatedDuration": "3 days"
+          },
+          {
+            "id": "incorporation-docs",
+            "title": "Prepare Incorporation Documents",
+            "description": "Generate articles of incorporation, bylaws, and required legal documents",
+            "status": "pending",
+            "assignedTo": "ai",
+            "priority": "high",
+            "dependencies": ["entity-structure"],
+            "estimatedDuration": "5 days"
+          },
+          {
+            "id": "legal-review",
+            "title": "Legal Document Review",
+            "description": "Have local legal counsel review all incorporation documents",
+            "status": "pending",
+            "assignedTo": "human",
+            "priority": "high",
+            "dependencies": ["incorporation-docs"],
+            "estimatedDuration": "1 week"
+          },
+          {
+            "id": "entity-registration",
+            "title": "Submit Entity Registration",
+            "description": "File incorporation documents with relevant government authorities",
+            "status": "pending",
+            "assignedTo": "human",
+            "priority": "high",
+            "dependencies": ["legal-review"],
+            "estimatedDuration": "2-4 weeks"
+          },
+          {
+            "id": "tax-registration",
+            "title": "Register for Tax Obligations",
+            "description": "Register entity for corporate tax, VAT, and other applicable taxes",
+            "status": "pending",
+            "assignedTo": "ai",
+            "priority": "medium",
+            "dependencies": ["entity-registration"],
+            "estimatedDuration": "1 week"
+          }
+        ]
+      },
+      {
+        "id": "hr-setup",
+        "name": "HR & Recruitment Setup",
+        "status": "pending",
+        "estimatedDuration": "2-4 weeks",
+        "tasks": [
+          {
+            "id": "payroll-setup",
+            "title": "Establish Payroll System",
+            "description": "Set up local payroll system and compliance with employment laws",
+            "status": "pending",
+            "assignedTo": "ai",
+            "priority": "high",
+            "dependencies": ["entity-setup"],
+            "estimatedDuration": "1 week"
+          },
+          {
+            "id": "employment-contracts",
+            "title": "Create Employment Contract Templates",
+            "description": "Develop compliant employment contracts for local jurisdiction",
+            "status": "pending",
+            "assignedTo": "ai",
+            "priority": "medium",
+            "estimatedDuration": "3 days"
+          },
+          {
+            "id": "job-descriptions",
+            "title": "Develop Job Descriptions",
+            "description": "Create job descriptions for initial roles: Sales Manager, Technical Support",
+            "status": "pending",
+            "assignedTo": "ai",
+            "priority": "medium",
+            "estimatedDuration": "2 days"
+          },
+          {
+            "id": "recruitment-strategy",
+            "title": "Design Recruitment Strategy",
+            "description": "Plan recruitment approach including job boards, agencies, and interview process",
+            "status": "pending",
+            "assignedTo": "human",
+            "priority": "medium",
+            "estimatedDuration": "1 week"
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "name": "Operational Setup",
+        "status": "pending",
+        "estimatedDuration": "2-3 weeks",
+        "tasks": [
+          {
+            "id": "banking-setup",
+            "title": "Open Corporate Bank Account",
+            "description": "Establish local banking relationships and open corporate accounts",
+            "status": "pending",
+            "assignedTo": "human",
+            "priority": "high",
+            "dependencies": ["entity-setup"],
+            "estimatedDuration": "1 week"
+          },
+          {
+            "id": "insurance-coverage",
+            "title": "Obtain Business Insurance",
+            "description": "Secure appropriate business insurance including professional liability",
+            "status": "pending",
+            "assignedTo": "ai",
+            "priority": "medium",
+            "estimatedDuration": "3 days"
+          },
+          {
+            "id": "office-setup",
+            "title": "Establish Business Address",
+            "description": "Secure business address (virtual office or physical location)",
+            "status": "pending",
+            "assignedTo": "human",
+            "priority": "medium",
+            "estimatedDuration": "1 week"
+          },
+          {
+            "id": "local-partnerships",
+            "title": "Identify Local Partners",
+            "description": "Research and initiate contact with potential local partners or distributors",
+            "status": "pending",
+            "assignedTo": "human",
+            "priority": "low",
+            "estimatedDuration": "2 weeks"
+          }
+        ]
+      },
+      {
+        "id": "activation",
+        "name": "Market Activation",
+        "status": "pending",
+        "estimatedDuration": "2-4 weeks",
+        "tasks": [
+          {
+            "id": "marketing-setup",
+            "title": "Localize Marketing Materials",
+            "description": "Adapt website, brochures, and marketing content for local market",
+            "status": "pending",
+            "assignedTo": "ai",
+            "priority": "high",
+            "dependencies": ["operations"],
+            "estimatedDuration": "1 week"
+          },
+          {
+            "id": "sales-enablement",
+            "title": "Sales Process Setup",
+            "description": "Establish sales processes, pricing, and customer onboarding procedures",
+            "status": "pending",
+            "assignedTo": "ai",
+            "priority": "high",
+            "estimatedDuration": "1 week"
+          },
+          {
+            "id": "pilot-customers",
+            "title": "Launch Pilot Program",
+            "description": "Onboard initial pilot customers to validate market approach",
+            "status": "pending",
+            "assignedTo": "human",
+            "priority": "high",
+            "dependencies": ["marketing-setup", "sales-enablement"],
+            "estimatedDuration": "2-4 weeks"
+          },
+          {
+            "id": "go-live",
+            "title": "Official Market Launch",
+            "description": "Execute full market launch with marketing campaign and sales activities",
+            "status": "pending",
+            "assignedTo": "human",
+            "priority": "high",
+            "dependencies": ["pilot-customers"],
+            "estimatedDuration": "1 week"
+          }
+        ]
+      }
+    ]
+  }
+}
